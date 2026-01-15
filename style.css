@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", cursive;
+    background:
+        radial-gradient(circle, rgba(255,182,193,0.4) 20%, transparent 20%) 0 0 / 40px 40px,
+        #ffe6f0;
+}
+
+/* EKRAN MANTIĞI */
+.screen {
+    display: none;
+    width: 100vw;
+    height: 100vh;
+}
+
+.screen.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* DEFTER GÖRÜNÜMÜ */
+.notebook {
+    background: #fffafc;
+    width: 350px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255,105,180,0.3);
+    border-left: 10px solid #ff7eb9;
+}
+
+.notebook.wide {
+    width: 90%;
+    max-width: 900px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+/* INPUT */
+input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ffb6c1;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #ff7eb9;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button:hover {
+    background: #ff5fa2;
+}
+
+/* KAYITLAR */
+.records-layout {
+    display: flex;
+    gap: 15px;
+}
+
+#recordList {
+    width: 30%;
+    list-style: none;
+    padding: 0;
+}
+
+#recordList li {
+    background: #ffe6f0;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#recordDetail {
+    width: 70%;
+}
+
+#detailMedia img,
+#detailMedia video {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+#noRecord {
+    color: gray;
+}
